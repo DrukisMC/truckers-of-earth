@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+tile.glb
+*.glb
+*.svg
+!docs/**/*.svg
+.osm_cache/
+.tile_cache/
+.DS_Store
